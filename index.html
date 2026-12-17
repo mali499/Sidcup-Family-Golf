@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Sidcup Family Golf | Frontend Demo</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/vendor/gsap.min.js"></script>
+  <script defer src="js/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="js/main.js"></script>
+  <body>
+    <video
+      muted
+      playsinline
+      loop
+      preload="none"
+      poster="assets/images/hero-poster.jpg"
+      src="assets/videos/driving-range.mp4"
+    ></video>
+    <div id="cursor"></div>
+    <div id="glow"></div>
+    <header>
+      <a class="logo" href="#home" aria-label="Sidcup Family Golf home"
+        >SIDCUP<b>FAMILY</b><b>GOLF</b></a
+      >
+      <button id="menu" aria-controls="links" aria-expanded="false">
+        Menu
+      </button>
+      <nav id="links">
+        <a href="#range">Toptracer Range</a><a href="#lessons">Golf Lessons</a
+        ><a href="#adventure">Adventure Golf</a><a href="#cafe">Café</a
+        ><a href="#events">Events</a>
+      </nav>
+      <a class="pill" href="#visit">Plan a visit</a>
+    </header>
+    <main>
+      <section id="home">
+        <div class="intro">
+          <h1>Eat<span>.</span> Drink<span>.</span> Play<span>.</span></h1>
+          <h2>Welcome to Sidcup Family Golf!</h2>
+          <p>
+            Track your swing on the range or take on the dinosaurs at our
+            adventure golf courses in Sidcup, South East London.
+          </p>
+          <a class="pill" href="#about">Explore the venue</a>
+        </div>
+        <button id="motion">Pause motion</button>
+      </section>
+      <div class="ticker">
+        <div>
+          <a href="#range">Toptracer Range</a><a href="#lessons">Golf Lessons</a
+          ><a href="#adventure">Adventure Golf</a><a href="#cafe">Café</a
+          ><a href="#events">Events</a>
+        </div>
+      </div>
+      <section id="about">
+        <img src="assets/images/driving-bays.jpg" alt="Driving range bays" />
+        <div>
+          <h2>About us</h2>
+          <p>
+            Our floodlit driving range has 46 bays across two levels, with
+            Toptracer in every bay. Practise on the green, work on your bunker
+            shots or bring the family for a round of crazy golf.
+          </p>
+        </div>
+        <img
+          src="assets/images/range-practice.jpg"
+          alt="Golfer practising at Sidcup"
+        />
+      </section>
+      <div class="grid">
+        <article id="range">
+          <img
+            src="assets/images/toptracer-screen.jpg"
+            alt="Toptracer screen"
+          />
+          <h2>Toptracer Range</h2>
+          <p>
+            Watch your ball flight on screen and compare distance and accuracy
+            with every shot.
+          </p>
+        </article>
+        <article id="lessons">
+          <img
+            src="assets/images/golf-lessons.jpg"
+            alt="Golf practice on grass"
+          />
+          <h2>Golf Lessons</h2>
+          <p>
+            Learn the basics or fine-tune your swing with a PGA-qualified coach.
+          </p>
+        </article>
+        <article id="adventure">
+          <img
+            src="assets/images/adventure-golf.jpg"
+            alt="Outdoor adventure golf course"
+          />
+          <h2>Adventure Golf</h2>
+          <p>
+            Pick one of two outdoor 18-hole dinosaur courses and see who can
+            finish under par.
+          </p>
+        </article>
+      </div>
+      <div class="grid duo">
+        <article id="cafe">
+          <img
+            src="assets/images/cafe.jpg"
+            alt="Family enjoying refreshments"
+          />
+          <h2>Café</h2>
+          <p>
+            Take a break between rounds with coffee and refreshments in the
+            clubhouse.
+          </p>
+        </article>
+        <article id="events">
+          <img
+            src="assets/images/group-events.jpg"
+            alt="Friends at the range"
+          />
+          <h2>Events</h2>
+          <p>
+            Planning a birthday or a team outing? Call the venue to discuss
+            group sizes and availability.
+          </p>
+        </article>
+      </div>
+      <section class="quote">
+        <div class="words">
+          <b aria-hidden="true">“</b>
+          <p>
+            One perfect drive. One lucky bounce. One more round before we go.
+          </p>
+          <b aria-hidden="true">”</b>
+        </div>
+      </section>
+      <section class="finish">
+        <h2>What are you waiting for?</h2>
+        <div class="grid">
+          <a href="#range"
+            ><img src="assets/images/toptracer-screen.jpg" alt="" /><strong
+              >Toptracer Range</strong
+            ></a
+          >
+          <a href="#lessons"
+            ><img src="assets/images/golf-lessons.jpg" alt="" /><strong
+              >Golf Lessons</strong
+            ></a
+          >
+          <a href="#adventure"
+            ><img src="assets/images/adventure-golf.jpg" alt="" /><strong
+              >Adventure Golf</strong
+            ></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer id="visit">
+      <h2>Plan a visit</h2>
+      <p>A20 Sidcup Bypass, Chislehurst, Kent BR7 6RP</p>
+      <a href="tel:+442083090181">020 8309 0181</a> ·
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=Sidcup+Family+Golf+BR7+6RP"
+        >Directions</a
+      >
+      <p><a href="#home">Back to top</a></p>
+      <small
+        >Independent frontend demo · Check opening times with the venue.</small
+      >
+    </footer>
+  </body>
+</html>
