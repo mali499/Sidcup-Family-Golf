@@ -34,6 +34,13 @@ A frontend practice project inspired by the Sidcup Family Golf website. I built 
 | `assets/videos/` | Compressed MP4 background |
 | `assets/fonts/` | Montserrat and its license |
 
+## 🚀 Live Demo
+
+Experience smooth scroll-driven animations, interactive hover
+effects, and responsive layouts built with GSAP and JavaScript.
+
+**[Explore the Live Website →](https://mali499.github.io/Sidcup-Family-Golf/)**
+
 ## Run locally
 
 Open `index.html` in a browser or run `python -m http.server 8000` from the project folder and visit [localhost](http://localhost:8000/). All site assets are local. No package installation or build step is required.
