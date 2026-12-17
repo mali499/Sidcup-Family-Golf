@@ -2,7 +2,6 @@
 
 A frontend practice project inspired by the Sidcup Family Golf website. I built this single-page demo to practise responsive layouts and learn how to coordinate video, scrolling and pointer interactions with GSAP.
 
-![Driving bays at the golf range](assets/images/driving-bays.jpg)
 
 ## What I practised
 
